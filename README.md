@@ -6,7 +6,7 @@
 
 ## 📸 Preview do Projeto
 
-![Preview do Animais Fantasticos](/preview.jpeg)
+![Preview do Animais Fantasticos](/preview.png)
 
 ---
 
