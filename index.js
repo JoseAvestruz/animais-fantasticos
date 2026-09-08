@@ -27,7 +27,7 @@ links.forEach((link)=>{
     }
 })
 
-const navegador = window.matchMedia(('max-width:700px')).matches;
+const navegador = window.matchMedia('(max-width:700px)').matches;
 
 if(navegador) {
     const menu = document.querySelector('.menu')
