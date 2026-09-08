@@ -14,3 +14,15 @@ imagens.forEach((imags)=>{
 })
      console.log(soma)
 }
+
+const links = document.querySelectorAll('a')
+
+links.forEach((link)=>{
+    const linkHeght = link.offsetWidth
+    const linkWitdh = link.offsetHeight
+    if(linkHeght >= 48 && linkWitdh >=48 ){
+        console.log(`O ${link} Tem Acessibildades Recomandadas pelo google`)
+    } else {
+        console.log(`O ${link} Nao tem Acessibilidade reccomendada pelo Google Mel`)
+    }
+})
