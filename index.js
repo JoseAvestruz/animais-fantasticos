@@ -86,7 +86,7 @@ function handleKeyboard(event) {
                     break;
 
                 default:
-                    window.alert('Function Not Found !')
+                    window.alert('Function Not Found !c')
 
       }
      
