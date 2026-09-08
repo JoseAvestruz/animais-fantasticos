@@ -33,3 +33,5 @@ if(navegador) {
     const menu = document.querySelector('.menu')
     menu.classList.add('menu-mobile')
 }
+
+//Eventos
