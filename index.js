@@ -35,3 +35,17 @@ if(navegador) {
 }
 
 //Eventos
+ const AnimaisLista = document.querySelector('.animais-lista')
+
+
+ function callbackAnimais(event){
+    console.log(event.target)
+ }
+ AnimaisLista.addEventListener('click',callbackAnimais)
+
+ const linkExterno = document.querySelector('a[href^="http"]')
+ function handleExterno(event){
+    event.preventDefault()
+console.log(event)
+ }
+ linkExterno.addEventListener('click',handleExterno)
