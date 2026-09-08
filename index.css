@@ -223,3 +223,7 @@ Configuracao das responsividade com Medias Queries
         margin-bottom: 0px;
     }
 }
+.fullscreen{
+    background-color: rgb(5, 52, 206);
+    color: aliceblue;
+}

@@ -49,3 +49,12 @@ if(navegador) {
 console.log(event)
  }
  linkExterno.addEventListener('click',handleExterno)
+
+ //dicas de exemplo 
+function handleKeyboard(event){
+    if(event.key === 'f')
+        document.body.classList.toggle('fullscreen')
+    console.log('cliado com sucesso')
+        
+}
+window.addEventListener('keydown',handleKeyboard)
