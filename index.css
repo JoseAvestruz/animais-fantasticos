@@ -179,6 +179,7 @@ body {
     height: 10px;
     margin-right: 10px;
     background-color: #FB5;
+    
 }
 
 .copy {
@@ -222,3 +223,4 @@ Configuracao das responsividade com Medias Queries
         margin-bottom: 0px;
     }
 }
+

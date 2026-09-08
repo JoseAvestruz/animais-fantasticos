@@ -26,3 +26,10 @@ links.forEach((link)=>{
         console.log(`O ${link} Nao tem Acessibilidade reccomendada pelo Google Mel`)
     }
 })
+
+const navegador = window.matchMedia(('max-width:700px')).matches;
+
+if(navegador) {
+    const menu = document.querySelector('.menu')
+    menu.classList.add('menu-mobile')
+}
