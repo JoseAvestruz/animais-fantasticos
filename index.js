@@ -85,6 +85,12 @@ function handleKeyboard(event) {
                     console.log('Terceira Classe Alterada com sucesso')
                     break;
 
+                    case 'z':
+                        document.body.classList.toggle('zz')
+                        window.alert('Classe Alterada com sucess')
+                        console.log('Classe Alterada com sucess')
+                        breakz
+
                 default:
                     window.alert('Function Not Found !');
                     console.log("Function Not Found !");
